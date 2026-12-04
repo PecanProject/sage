@@ -41,6 +41,8 @@ python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
+For a reproducible install on Linux x86-64 with Python 3.12, use `pip install -r requirements-linux-py312.txt` in the virtual environment. This file records the full dependency set for that platform. Regenerate it with the command in its header when updating dependencies.
+
 **Model provider.** Agents and providers are defined in `src/opencode.json`. `src/eval_config.json` selects the provider and model a run uses. Put a real key in the provider's `options.apiKey` field; the repo ships a placeholder.
 
 ## Usage
