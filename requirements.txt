@@ -9,7 +9,7 @@ uvicorn
 
 # Streamlit review UI (streamlit_app/)
 streamlit[pdf]
-pypdfium2
+pypdfium2==5.10.1
 
 # Marker CLI, invoked as a subprocess by streamlit_app/marker_pipeline.py
-marker-pdf
+marker-pdf==2.2.1
